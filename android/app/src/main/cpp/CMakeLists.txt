@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(guillem C)
+set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O2 -ffast-math -w")
+add_library(guillem SHARED n64port.c)
+target_link_libraries(guillem m log)
