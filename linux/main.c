@@ -27,8 +27,8 @@ static void set_region(JNIEnv *env, jintArray arr, jint start, jint len, const j
     (void)env;
     memcpy(arr + start, buf, (size_t)len * sizeof(jint));
 }
-static const struct JNIN jn = { set_region };
-static JNIEnv envobj = &jn;
+static const struct JNIN jni_tabla = { set_region };
+static JNIEnv envobj = &jni_tabla;
 #define ENV (&envobj)
 #define NAT(n) Java_com_shute_guillem_Native_##n
 

@@ -8,8 +8,8 @@ void Java_com_shute_guillem_Native_restart(JNIEnv *env, jclass c);
 void Java_com_shute_guillem_Native_frame(JNIEnv *env, jclass c, jfloat dt, jfloat mx, jfloat mz, jboolean jp, jboolean jh, jboolean run, jfloat dyaw, jfloat dpitch, jboolean title, jintArray out);
 jint Java_com_shute_guillem_Native_gems(JNIEnv *env, jclass c);
 static void set_region(JNIEnv *env, jintArray arr, jint s, jint l, const jint *b) { memcpy(arr + s, b, l * 4); }
-static const struct JNIN jn = { set_region };
-static JNIEnv envobj = &jn;
+static const struct JNIN jni_tabla = { set_region };
+static JNIEnv envobj = &jni_tabla;
 int main(int argc, char **argv) {
     static int out[160 * 120];
     Java_com_shute_guillem_Native_init(&envobj, 0);
