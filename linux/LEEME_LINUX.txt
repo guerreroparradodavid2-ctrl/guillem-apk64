@@ -1,0 +1,14 @@
+Guillem the Frutem Adventure - version Linux (SDL2), para SHUTE OS / Raspberry Pi.
+
+Ejecutar: ./lanzar_guillem.sh   (o ./guillem)
+Opciones: -jugar (salta el titulo)   -frames N (sale tras N fotogramas)   -shot archivo.bmp (guarda la ultima imagen)
+
+Controles
+  Teclado y raton: WASD o flechas = moverse, raton = camara, Espacio = saltar, Shift = correr, Enter = empezar/reiniciar, Esc = salir.
+  Mando: stick izquierdo = moverse, stick derecho = camara, A = saltar, X o B o gatillo derecho = correr,
+         A o Start = empezar/reiniciar, Back = salir. Se puede conectar el mando en cualquier momento.
+
+Dependencias (Raspberry Pi OS / Debian): sudo apt install libsdl2-2.0-0 libsdl2-mixer-2.0-0
+Archivos necesarios junto al programa: bgm.mp3 (musica) y title.bmp (pantalla de titulo). Sin ellos el juego funciona igual, sin musica o sin imagen.
+
+Estado: compila para x86_64 y ARM64. NO esta probado en una Raspberry Pi real ni con un mando real.
